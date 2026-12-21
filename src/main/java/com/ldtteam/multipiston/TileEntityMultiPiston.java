@@ -52,7 +52,7 @@ public class TileEntityMultiPiston extends BlockEntity implements IRotatableBloc
     /**
      * Max block range.
      */
-    private static final int MAX_RANGE = 10;
+    private static final int MAX_RANGE = 25;
 
     /**
      * Max block speed.
